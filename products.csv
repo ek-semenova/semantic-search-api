@@ -1,0 +1,151 @@
+product_id,name,description,category,price
+1,Resistance Bands,"Hand-crafted, microwave safe, unique design.",Electronics,717.45
+2,Garden Hose,"Advanced features, long battery life, health tracking.",Beauty,663.6
+3,Building Blocks Set,"Conical burr, consistent grind, adjustable settings.",Sports & Outdoors,287.13
+4,Electric Kettle,"Leak-proof, insulated, eco-friendly.",Toys & Games,955.32
+5,Lipstick Set,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Apparel,740.52
+6,Resistance Bands,"Versatile for strength training, various resistance levels.",Books,558.81
+7,Cookbook,"Non-slip surface, extra thick for comfort, durable material.",Electronics,615.6
+8,Smart Home Hub,"Fast boiling, sleek design, automatic shut-off.",Books,425.4
+9,Air Fryer,"Conical burr, consistent grind, adjustable settings.",Toys & Games,255.25
+10,Air Fryer,"Powerful sound, portable, waterproof for outdoor adventures.",Sports & Outdoors,362.41
+11,Blender,"Adjustable height, lumbar support, breathable mesh.",Sports & Outdoors,760.27
+12,Digital Camera,"Hand-crafted, microwave safe, unique design.",Automotive,24.25
+13,Beginner's Telescope,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Toys & Games,124.91
+14,Blender,"Creative play, educational, durable plastic.",Electronics,55.54
+15,Espresso Machine,"Ultra-soft, warm, decorative for sofa or bed.",Automotive,50.32
+16,Drone,"Ultra-soft, warm, decorative for sofa or bed.",Apparel,856.91
+17,Noise-Cancelling Headphones,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Automotive,706.62
+18,Blender,"Precision control, customizable buttons, RGB lighting.",Home & Kitchen,479.43
+19,Dog Bed,"Versatile for strength training, various resistance levels.",Electronics,106.86
+20,Waterproof Bluetooth Speaker,"Immersive audio, active noise cancellation, comfortable over-ear design.",Home & Kitchen,496.7
+21,Noise-Cancelling Headphones,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Toys & Games,478.74
+22,Lipstick Set,"Adjustable height, lumbar support, breathable mesh.",Beauty,181.47
+23,Ceramic Mug,"Adjustable brightness, modern design, eye-caring light.",Home & Kitchen,439.51
+24,Gaming Mouse,"Immersive audio, active noise cancellation, comfortable over-ear design.",Apparel,404.52
+25,Drone,"Immersive audio, active noise cancellation, comfortable over-ear design.",Automotive,619.69
+26,Running Shoes,"Mood lighting, remote control, easy installation.",Beauty,638.74
+27,Coffee Grinder,"Centralized control, voice assistant integration, compatible with many devices.",Automotive,54.85
+28,LED Strip Lights,"Adjustable height, lumbar support, breathable mesh.",Home & Kitchen,380.87
+29,Wireless Earbuds,"Ultra-soft, warm, decorative for sofa or bed.",Automotive,629.6
+30,Building Blocks Set,"Hand-crafted, microwave safe, unique design.",Toys & Games,508.1
+31,Espresso Machine,"Advanced features, long battery life, health tracking.",Beauty,857.92
+32,Ergonomic Office Chair,"Delicious recipes, easy to follow, inspiring photography.",Toys & Games,662.11
+33,Fantasy Novel,"Immersive audio, active noise cancellation, comfortable over-ear design.",Home & Kitchen,171.31
+34,Lipstick Set,"Glare-free screen, long battery life, thousands of books.",Toys & Games,79.86
+35,Bluetooth Speaker,"Ultra-soft, warm, decorative for sofa or bed.",Apparel,646.0
+36,Resistance Bands,"Non-slip surface, extra thick for comfort, durable material.",Home & Kitchen,36.25
+37,Casual Denim Jacket,"Ultra-soft, warm, decorative for sofa or bed.",Home & Kitchen,589.92
+38,Robot Vacuum,"Automated cleaning, smart navigation, pet-friendly.",Home & Kitchen,940.83
+39,Running Shoes,"Healthy cooking, versatile, large capacity.",Electronics,579.72
+40,Skincare Serum,"Adjustable brightness, modern design, eye-caring light.",Automotive,394.29
+41,Bluetooth Speaker,"Robust, great for poolside, long battery life.",Electronics,646.86
+42,Ebook Reader,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Electronics,463.67
+43,Noise-Cancelling Headphones,"Soft and breathable fabric, eco-friendly, stylish fit.",Apparel,550.16
+44,Hiking Backpack,"Warm and soft, perfect for chilly evenings, breathable fabric.",Beauty,942.05
+45,LED Strip Lights,"Non-slip surface, extra thick for comfort, durable material.",Automotive,392.24
+46,Fantasy Novel,"4K camera, stable flight, ideal for aerial photography.",Toys & Games,961.58
+47,Electric Kettle,"Healthy cooking, versatile, large capacity.",Sports & Outdoors,906.3
+48,Portable Projector,"Crystal clear sound, secure fit, compact charging case.",Home & Kitchen,203.83
+49,Skincare Serum,"Hand-crafted, microwave safe, unique design.",Toys & Games,78.67
+50,Desk Lamp,"Powerful sound, portable, waterproof for outdoor adventures.",Home & Kitchen,109.77
+51,Digital Camera,"Non-slip surface, extra thick for comfort, durable material.",Apparel,28.04
+52,Beginner's Telescope,"Crystal clear sound, secure fit, compact charging case.",Home & Kitchen,103.5
+53,Robot Vacuum,"Flexible, kink-free, perfect for garden irrigation.",Electronics,686.18
+54,Noise-Cancelling Headphones,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Automotive,80.48
+55,Yoga Mat,"Lightweight, spacious, perfect for multi-day trips.",Sports & Outdoors,325.79
+56,Robot Vacuum,"High resolution, interchangeable lenses, professional quality.",Books,846.43
+57,Garden Hose,"Delicious recipes, easy to follow, inspiring photography.",Home & Kitchen,33.04
+58,Casual Denim Jacket,"Glare-free screen, long battery life, thousands of books.",Toys & Games,816.32
+59,Ebook Reader,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Electronics,289.04
+60,Fleece Hoodie,"Delicious recipes, easy to follow, inspiring photography.",Books,126.98
+61,Weighted Blanket,"Lightweight, spacious, perfect for multi-day trips.",Sports & Outdoors,699.77
+62,Digital Camera,"Ultra-soft, warm, decorative for sofa or bed.",Books,632.65
+63,Skincare Serum,"Epic quest, magical world, captivating characters.",Electronics,878.7
+64,Velvet Armchair,"Luxurious seating, soft velvet upholstery, perfect for a cozy reading nook. Hand-crafted, microwave safe, unique design.",Home & Kitchen,737.72
+65,Building Blocks Set,"Easy to set up, clear views of planets and stars, great for astronomy beginners.",Automotive,805.45
+66,Electric Kettle,"Versatile for strength training, various resistance levels.",Beauty,289.21
+67,Skincare Serum,"Classic style, comfortable fit, versatile for everyday wear.",Automotive,185.67
+68,Smart Home Hub,"Easy to set up, clear views of planets and stars, great for astronomy beginners.",Beauty,753.11
+69,Beginner's Telescope,"Advanced features, long battery life, health tracking.",Books,808.77
+70,Lipstick Set,"Healthy cooking, versatile, large capacity.",Apparel,990.6
+71,Wireless Earbuds,"Mood lighting, remote control, easy installation.",Toys & Games,418.49
+72,Casual Denim Jacket,"Lightweight, supportive, ideal for marathon training.",Toys & Games,378.3
+73,Blender,"Centralized control, voice assistant integration, compatible with many devices.",Books,778.65
+74,Ebook Reader,"Luxurious seating, soft velvet upholstery, perfect for a cozy reading nook.",Home & Kitchen,347.4
+75,Running Shoes,"Orthopedic support, machine washable cover, ultimate pet comfort.",Home & Kitchen,931.45
+76,Garden Hose,"Portable entertainment, clear image, built-in speakers.",Automotive,859.83
+77,Building Blocks Set,"Epic quest, magical world, captivating characters.",Toys & Games,434.7
+78,Smart Watch,"Crystal clear sound, secure fit, compact charging case.",Toys & Games,753.36
+79,Running Shoes,"Glare-free screen, long battery life, thousands of books.",Beauty,757.0
+80,Fantasy Novel,"Immersive audio, active noise cancellation, comfortable over-ear design.",Apparel,112.09
+81,Bluetooth Speaker,"Advanced features, long battery life, health tracking.",Electronics,903.53
+82,Blender,"Precision control, customizable buttons, RGB lighting.",Home & Kitchen,510.2
+83,Smart Watch,"Connects to your smart home, voice control compatible. Soft and breathable fabric, eco-friendly, stylish fit.",Electronics,828.19
+84,Electric Kettle,"Adjustable height, lumbar support, breathable mesh.",Beauty,326.85
+85,Blender,"Ultra-soft, warm, decorative for sofa or bed.",Sports & Outdoors,896.57
+86,Air Fryer,"Powerful sound, portable, waterproof for outdoor adventures.",Beauty,395.31
+87,Desk Lamp,"Portable entertainment, clear image, built-in speakers.",Home & Kitchen,20.73
+88,Electric Kettle,"Delicious recipes, easy to follow, inspiring photography.",Home & Kitchen,906.33
+89,Portable Projector,"Crystal clear sound, secure fit, compact charging case.",Beauty,100.37
+90,Portable Projector,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Electronics,326.12
+91,Ceramic Mug,"Lightweight, spacious, perfect for multi-day trips.",Books,950.56
+92,Organic Cotton T-Shirt,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Home & Kitchen,951.1
+93,Resistance Bands,"Hand-crafted, microwave safe, unique design.",Beauty,577.7
+94,LED Strip Lights,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Toys & Games,635.52
+95,Fantasy Novel,"Healthy cooking, versatile, large capacity.",Beauty,453.96
+96,Bluetooth Speaker,"Fast boiling, sleek design, automatic shut-off.",Apparel,300.28
+97,Electric Kettle,"High resolution, interchangeable lenses, professional quality.",Books,335.38
+98,Gaming Mouse,"Robust, great for poolside, long battery life.",Sports & Outdoors,675.79
+99,Fleece Hoodie,"Easy to set up, clear views of planets and stars, great for astronomy beginners.",Electronics,754.85
+100,Ceramic Mug,"Lightweight, spacious, perfect for multi-day trips.",Automotive,793.66
+101,Smart Home Hub,"Connects to your smart home, voice control compatible. Portable entertainment, clear image, built-in speakers.",Electronics,791.72
+102,Blender,"Lightweight, supportive, ideal for marathon training.",Books,100.29
+103,Ergonomic Office Chair,"Portable entertainment, clear image, built-in speakers.",Books,499.48
+104,Portable Projector,"Lightweight, supportive, ideal for marathon training.",Books,66.98
+105,Beginner's Telescope,"Flexible, kink-free, perfect for garden irrigation.",Sports & Outdoors,554.03
+106,Drone,"Classic style, comfortable fit, versatile for everyday wear.",Toys & Games,447.12
+107,Coffee Grinder,"Classic style, comfortable fit, versatile for everyday wear.",Books,888.83
+108,Portable Projector,"Immersive audio, active noise cancellation, comfortable over-ear design.",Beauty,357.41
+109,Smart Watch,"Portable entertainment, clear image, built-in speakers.",Sports & Outdoors,125.9
+110,Portable Projector,"Crystal clear sound, secure fit, compact charging case.",Automotive,151.56
+111,Ergonomic Office Chair,"High resolution, interchangeable lenses, professional quality.",Books,763.9
+112,Skincare Serum,"Hand-crafted, microwave safe, unique design.",Beauty,622.04
+113,Espresso Machine,"Automated cleaning, smart navigation, pet-friendly.",Toys & Games,110.11
+114,Smart Watch,"Connects to your smart home, voice control compatible. Hand-crafted, microwave safe, unique design.",Electronics,93.27
+115,Organic Cotton T-Shirt,"Anti-aging formula, hydrating, natural ingredients.",Toys & Games,703.96
+116,Ebook Reader,"Vibrant colors, long-lasting wear, moisturizing formula.",Automotive,82.04
+117,Skincare Serum,"Lightweight, spacious, perfect for multi-day trips.",Books,823.64
+118,Resistance Bands,"Fast boiling, sleek design, automatic shut-off.",Automotive,709.18
+119,Coffee Grinder,"Epic quest, magical world, captivating characters.",Sports & Outdoors,90.54
+120,Bluetooth Speaker,"Professional grade, perfect for coffee enthusiasts, easy to clean.",Home & Kitchen,93.99
+121,Building Blocks Set,"Adjustable brightness, modern design, eye-caring light.",Books,986.77
+122,Building Blocks Set,"Hand-crafted, microwave safe, unique design.",Home & Kitchen,380.53
+123,Ebook Reader,"Precision control, customizable buttons, RGB lighting.",Beauty,376.94
+124,Reusable Water Bottle,"4K camera, stable flight, ideal for aerial photography.",Apparel,814.67
+125,Cozy Throw Blanket,"4K camera, stable flight, ideal for aerial photography.",Electronics,947.78
+126,Resistance Bands,"Orthopedic support, machine washable cover, ultimate pet comfort.",Automotive,986.14
+127,Cozy Throw Blanket,"Robust, great for poolside, long battery life.",Toys & Games,755.84
+128,Robot Vacuum,"Robust, great for poolside, long battery life.",Apparel,382.5
+129,Dog Bed,"Fast boiling, sleek design, automatic shut-off.",Books,92.67
+130,Ergonomic Office Chair,"Conical burr, consistent grind, adjustable settings.",Home & Kitchen,779.38
+131,Smart Home Hub,"Conical burr, consistent grind, adjustable settings.",Toys & Games,562.82
+132,Resistance Bands,"Warm and soft, perfect for chilly evenings, breathable fabric.",Home & Kitchen,429.98
+133,Building Blocks Set,"Vibrant colors, long-lasting wear, moisturizing formula.",Sports & Outdoors,907.29
+134,Garden Hose,"Orthopedic support, machine washable cover, ultimate pet comfort.",Home & Kitchen,120.09
+135,Digital Camera,"Hand-crafted, microwave safe, unique design.",Sports & Outdoors,497.7
+136,Reusable Water Bottle,"Mood lighting, remote control, easy installation.",Beauty,21.24
+137,Cozy Throw Blanket,"Hand-crafted, microwave safe, unique design.",Toys & Games,473.97
+138,Fantasy Novel,"Soft and breathable fabric, eco-friendly, stylish fit.",Toys & Games,65.74
+139,Drone,"Delicious recipes, easy to follow, inspiring photography.",Electronics,127.63
+140,LED Strip Lights,"Automated cleaning, smart navigation, pet-friendly.",Books,126.35
+141,Noise-Cancelling Headphones,"Portable entertainment, clear image, built-in speakers.",Sports & Outdoors,652.72
+142,Yoga Mat,"Adjustable brightness, modern design, eye-caring light.",Electronics,748.58
+143,LED Strip Lights,"Mood lighting, remote control, easy installation.",Home & Kitchen,587.54
+144,LED Strip Lights,"Orthopedic support, machine washable cover, ultimate pet comfort.",Home & Kitchen,962.55
+145,Hiking Backpack,"Flexible, kink-free, perfect for garden irrigation.",Electronics,381.12
+146,Dog Bed,"Non-slip surface, extra thick for comfort, durable material.",Toys & Games,292.85
+147,Air Fryer,"Portable entertainment, clear image, built-in speakers.",Home & Kitchen,869.91
+148,LED Strip Lights,"Adjustable height, lumbar support, breathable mesh.",Automotive,231.36
+149,Running Shoes,"High-speed motor, pulverizes ingredients, perfect for smoothies.",Beauty,963.59
+150,Resistance Bands,"Flexible, kink-free, perfect for garden irrigation.",Beauty,22.03
